@@ -1,4 +1,4 @@
-<!--# Hi 👋, I'm Naman Saini
+# Hi 👋, I'm Naman Saini
 
 🎓 First-Year B.Tech Student in Electronics & Communication Engineering (ECE)
 
